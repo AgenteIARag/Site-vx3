@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgs" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06142A"/>
+      <stop offset="55%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#16355F"/>
+    </linearGradient>
+    <radialGradient id="glows" cx="78%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#C9A24B" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#C9A24B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgs)"/>
+  <rect width="1600" height="900" fill="url(#glows)"/>
+  <!-- Gráfico e sliders estilizados -->
+  <g transform="translate(960,210)">
+    <rect x="0" y="0" width="520" height="420" rx="26" fill="#0A1E3A" fill-opacity="0.88" stroke="#C9A24B" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="44" y="56" width="220" height="16" rx="8" fill="#E5C77B" fill-opacity="0.85"/>
+    <rect x="44" y="114" width="432" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.14"/>
+    <rect x="44" y="114" width="290" height="10" rx="5" fill="#C9A24B"/>
+    <circle cx="334" cy="119" r="14" fill="#E5C77B" stroke="#06142A" stroke-width="3"/>
+    <rect x="44" y="182" width="432" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.14"/>
+    <rect x="44" y="182" width="350" height="10" rx="5" fill="#4ADE80"/>
+    <circle cx="394" cy="187" r="14" fill="#4ADE80" stroke="#06142A" stroke-width="3"/>
+    <!-- Barras de projeção -->
+    <rect x="54" y="300" width="48" height="72" rx="8" fill="#1E3A66"/>
+    <rect x="128" y="274" width="48" height="98" rx="8" fill="#23487D"/>
+    <rect x="202" y="248" width="48" height="124" rx="8" fill="#2A5896"/>
+    <rect x="276" y="226" width="48" height="146" rx="8" fill="#C9A24B" fill-opacity="0.72"/>
+    <rect x="350" y="204" width="48" height="168" rx="8" fill="#E5C77B"/>
+    <rect x="424" y="240" width="48" height="132" rx="8" fill="#16A34A" fill-opacity="0.85"/>
+  </g>
+</svg>
