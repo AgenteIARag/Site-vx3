@@ -5,7 +5,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!assets/|img/|llms\\.txt|llms-full\\.txt|robots\\.txt|sitemap\\.xml).*)",
+      "source": "/((?!assets/|img/|llms\\.txt|llms-full\\.txt|robots\\.txt|sitemap\\.xml|google[a-f0-9]+\\.html).*)",
       "destination": "/index.html"
     }
   ],

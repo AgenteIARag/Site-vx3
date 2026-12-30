@@ -6,6 +6,7 @@ import { PaginaContempladas } from './Contempladas';
 import Admin from './Admin';
 import { SiteConfigProvider } from './SiteConfigContext';
 import { Categoria } from './simulador';
+import { trackPageView } from './analytics';
 
 function lerHash() {
   const raw = window.location.hash.replace(/^#/, '') || '/';
@@ -20,6 +21,10 @@ function ConteudoApp() {
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
   }, []);
+
+  useEffect(() => {
+    trackPageView(rota.path);
+  }, [rota.path]);
 
   if (rota.path === '/admin') {
     return <Admin />;

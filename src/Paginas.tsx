@@ -12,6 +12,7 @@ import BannerRotativo from './BannerRotativo';
 import { SecaoContempladas } from './Contempladas';
 import { Categoria, brl } from './simulador';
 import { salvarCandidato, salvarLeadSimples, CURRICULO_MAX, CURRICULO_TIPOS } from './supabase';
+import { trackJobApplication, trackLeadCreated, trackWhatsAppClick } from './analytics';
 import UploadFileIcon from '@mui/icons-material/UploadFile';
 import NorthEastIcon from '@mui/icons-material/NorthEast';
 import CheckIcon from '@mui/icons-material/Check';
@@ -133,6 +134,8 @@ function FormInicial() {
         origem: 'Formulário',
         segmento_interesse: INTERESSE_LABEL[interesse] || interesse,
       });
+      window.oaiq?.('measure', 'lead_created', { type: 'customer_action' });
+      trackLeadCreated('Formulário Inicial', INTERESSE_LABEL[interesse] || interesse);
     } catch (err) { console.error(err); }
     window.location.hash = `/simulacao?i=${encodeURIComponent(interesse)}`;
   };
@@ -424,7 +427,7 @@ export function Obrigado() {
       )}
 
       <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} justifyContent="center" mt={4}>
-        <Button href={zapLinkCfg(msg)} target="_blank" size="large" variant="contained" color="secondary" startIcon={<WhatsAppIcon />}>
+        <Button href={zapLinkCfg(msg)} onClick={() => trackWhatsAppClick('Obrigado')} target="_blank" size="large" variant="contained" color="secondary" startIcon={<WhatsAppIcon />}>
           Falar agora com um consultor
         </Button>
         <Button href="#/" size="large" variant="outlined">Voltar ao início</Button>
@@ -515,6 +518,7 @@ export function Trabalhe() {
         },
         arquivo,
       );
+      trackJobApplication(f.area_interesse);
       setSucesso(true);
     } catch (err) {
       console.error(err);

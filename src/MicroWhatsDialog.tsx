@@ -7,6 +7,7 @@ import WhatsAppIcon from '@mui/icons-material/WhatsApp';
 import { GOLD, NAVY } from './Layout';
 import { useSiteConfig } from './SiteConfigContext';
 import { salvarLeadSimples } from './supabase';
+import { trackLeadCreated, trackWhatsAppClick } from './analytics';
 
 export default function MicroWhatsDialog() {
   const { config, zapLinkCfg, microWhatsOpen, microWhatsSegmentoInicial, fecharMicroWhats } = useSiteConfig();
@@ -54,9 +55,11 @@ export default function MicroWhatsDialog() {
         origem: 'MicroWhats',
         segmento_interesse: segmento,
       });
+      trackLeadCreated('MicroWhats', segmento);
     } catch (err) {
       console.error('Erro ao salvar lead MicroWhats:', err);
     }
+    trackWhatsAppClick('MicroWhats', { segment: segmento });
 
     const template = cfg.mensagem_padrao || 'Olá! Sou {nome}, tenho interesse em {segmento} e gostaria de falar com um especialista da {marca}.';
     const msg = template

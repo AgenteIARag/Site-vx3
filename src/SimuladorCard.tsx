@@ -11,6 +11,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { Categoria, REGRAS, brl, calcularParcela } from './simulador';
 import { salvarLeadESimulacao } from './supabase';
+import { trackSimulationComplete } from './analytics';
 
 const ICONES: Record<Categoria, JSX.Element> = {
   imovel: <HomeIcon fontSize="large" />,
@@ -57,6 +58,7 @@ export default function SimuladorCard({ inicial = 'imovel' }: { inicial?: Catego
         },
         { categoria: regra.label, valor_carta: valor, prazo_meses: prazo, parcela_estimada: Number(parcela.toFixed(2)) },
       );
+      trackSimulationComplete(regra.label, valor, prazo, Number(parcela.toFixed(2)));
     } catch (e) {
       console.error(e);
     }
