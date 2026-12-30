@@ -1,0 +1,64 @@
+# Vx3 Consórcios — Base de Conhecimento Completa
+
+> A Vx3 Consórcios é especializada no planejamento financeiro por meio de consórcios para imóveis, veículos leves e pesados, serviços e cartas contempladas, com atendimento próximo, transparente e sem juros de financiamento.
+
+## 1. Visão Geral da Empresa
+
+- **Nome da Marca:** Vx3 Consórcios
+- **Proposta de Valor:** Orientar pessoas e empresas a planejar a aquisição de bens e serviços com responsabilidade, linguagem clara e parcelas planejadas, sem os juros tradicionais de financiamento.
+- **Canal Principal de Atendimento:** WhatsApp +55 (75) 8709-9988 (`https://wa.me/557587099988`)
+- **Horário de Atendimento:** Segunda a sexta-feira, das 08h às 18h
+
+## 2. Como Funciona o Consórcio na Vx3
+
+1. **01 — Defina seu objetivo:** Escolha o bem ou serviço que deseja conquistar (imóvel, veículo, pesado ou serviço).
+2. **02 — Encontre seu plano:** Avalie opções de crédito e parcelas adequadas ao seu orçamento por meio do simulador online (`/#/simulacao`) ou atendimento consultivo.
+3. **03 — Participe do grupo:** Contribua mensalmente e concorra à contemplação por sorteio mensal ou por oferta de lance.
+4. **04 — Realize sua conquista:** Utilize o poder de compra à vista após a contemplação e o cumprimento das condições contratuais do grupo.
+
+**Nota de Transparência:** Consórcio não possui juros de financiamento, mas inclui taxa de administração e pode incluir fundo de reserva, seguro e reajustes conforme contrato. Não há garantia de data de contemplação, pois ela ocorre por sorteio ou lance.
+
+## 3. Segmentos e Regras do Simulador
+
+A fórmula de estimativa usada no simulador online considera:
+`parcela_estimada = (valor_carta * (1 + (taxa_administracao + fundo_reserva) / 100)) / prazo_meses`
+
+| Segmento | Rota | Carta Mínima | Carta Máxima | Prazo (meses) | Taxa Adm. Total | Fundo de Reserva | Finalidades |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Imóveis | `/#/imoveis` | R$ 100.000 | R$ 1.500.000 | 60 a 240 | 20% | 2% | Casa, apartamento, terreno, imóvel comercial, construção e reforma |
+| Veículos | `/#/veiculos` | R$ 35.000 | R$ 250.000 | 36 a 100 | 16% | 2% | Carro novo ou seminovo, moto e utilitário |
+| Pesados | `/#/simulacao?i=pesados` | R$ 150.000 | R$ 600.000 | 48 a 120 | 14% | 2% | Caminhões, máquinas e implementos |
+| Serviços | `/#/servicos` | R$ 15.000 | R$ 60.000 | 12 a 48 | 18% | 2% | Saúde, estética, bem-estar e viagens |
+
+## 4. Cartas Contempladas
+
+Na rota `/#/contempladas`, clientes podem consultar um painel atualizado em tempo real com cartas já contempladas disponíveis para transferência, permitindo acesso ágil ao crédito para realização imediata após análise e transferência.
+
+## 5. Perguntas Frequentes (FAQ)
+
+### Como sou contemplado?
+Por sorteio mensal ou por lance, conforme as regras do grupo.
+
+### Existem juros no consórcio?
+Não há juros de financiamento. Há taxa de administração e pode haver fundo de reserva, seguro e reajustes, conforme contrato.
+
+### Posso dar lance?
+Sim, oferecendo um valor para tentar antecipar sua contemplação nas assembleias do grupo.
+
+### Há garantia de data de contemplação?
+Não. A contemplação depende exclusivamente de sorteio ou lance vencedor.
+
+## 6. Mapa de Rotas do Site
+
+- `/#/` — Página inicial com destaques, segmentos, etapas e acesso ao simulador
+- `/#/quem-somos` — Apresentação institucional e valores da Vx3 Consórcios
+- `/#/imoveis` — Consórcio de Imóveis
+- `/#/veiculos` — Consórcio de Veículos e Pesados
+- `/#/servicos` — Consórcio de Serviços
+- `/#/contempladas` — Painel de Cartas Contempladas
+- `/#/como-funciona` — Etapas do consórcio e Dúvidas Frequentes
+- `/#/simulacao` — Simulador interativo (`?i=imovel`, `?i=veiculo`, `?i=pesados`, `?i=servicos`)
+- `/#/contato` — Contato direto e envio de solicitação
+- `/#/trabalhe-conosco` — Cadastro de candidatos e envio de currículo
+- `/#/privacidade` — Política de Privacidade
+- `/#/termos` — Termos de Uso
