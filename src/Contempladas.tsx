@@ -231,7 +231,7 @@ function ModalJuncao({ open, onClose, selecionadas }: { open: boolean; onClose: 
         <Button onClick={copiar} variant="outlined" startIcon={<ContentCopyIcon />}>
           {copiado ? 'Resumo copiado!' : 'Copiar resumo'}
         </Button>
-        <Button href={zapLinkCfg(msgWhatsJuncao(selecionadas))} onClick={() => trackWhatsAppClick('Contempladas Junção', { quantidade_cotas: selecionadas.length })} target="_blank" variant="contained" color="secondary" startIcon={<WhatsAppIcon />}>
+        <Button className="btn-whatsapp-contemplada" data-track="whatsapp-contemplada" href={zapLinkCfg(msgWhatsJuncao(selecionadas))} onClick={() => trackWhatsAppClick('Contempladas Junção', { quantidade_cotas: selecionadas.length })} target="_blank" variant="contained" color="secondary" startIcon={<WhatsAppIcon />}>
           Negociar no WhatsApp
         </Button>
       </DialogActions>
@@ -603,6 +603,8 @@ function PainelContempladas({ modoResumo = false }: { modoResumo?: boolean }) {
                         </TableCell>
                         <TableCell align="right" sx={{ whiteSpace: 'nowrap', pr: 2 }}>
                           <Button
+                            className="btn-whatsapp-contemplada"
+                            data-track="whatsapp-contemplada"
                             href={zapLinkCfg(msgWhatsCota(c))}
                             onClick={() => trackWhatsAppClick('Contempladas Cota', { codigo_cota: c.codigo, segment: c.segmento })}
                             target="_blank"
@@ -661,7 +663,7 @@ function PainelContempladas({ modoResumo = false }: { modoResumo?: boolean }) {
                         <Grid item xs={6}><Typography variant="caption" color="text.secondary" display="block">Saldo devedor</Typography><span style={{ fontVariantNumeric: 'tabular-nums' }}>{brl2(saldo)}</span></Grid>
                         <Grid item xs={6}><Typography variant="caption" color="text.secondary" display="block">Transferência</Typography><span style={{ fontVariantNumeric: 'tabular-nums' }}>{brl2(c.transferencia)}</span></Grid>
                       </Grid>
-                      <Button href={zapLinkCfg(msgWhatsCota(c))} onClick={() => trackWhatsAppClick('Contempladas Cota', { codigo_cota: c.codigo, segment: c.segmento })} target="_blank" fullWidth size="small" variant="contained" color="secondary" startIcon={<WhatsAppIcon />} sx={{ mt: 'auto', borderRadius: 2 }}>
+                      <Button className="btn-whatsapp-contemplada" data-track="whatsapp-contemplada" href={zapLinkCfg(msgWhatsCota(c))} onClick={() => trackWhatsAppClick('Contempladas Cota', { codigo_cota: c.codigo, segment: c.segmento })} target="_blank" fullWidth size="small" variant="contained" color="secondary" startIcon={<WhatsAppIcon />} sx={{ mt: 'auto', borderRadius: 2 }}>
                         Negociar no WhatsApp
                       </Button>
                     </Paper>
@@ -720,6 +722,8 @@ function PainelContempladas({ modoResumo = false }: { modoResumo?: boolean }) {
               Somar selecionadas
             </Button>
             <Button
+              className="btn-whatsapp-contemplada"
+              data-track="whatsapp-contemplada"
               size="small"
               variant="contained"
               color="secondary"
